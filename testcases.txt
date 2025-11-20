@@ -1,0 +1,45 @@
+curl -X POST "http://localhost:8000/solve" \
+     -H "Content-Type: application/json" \
+     -d '{
+           "email": "your-email@example.com",
+           "secret": "your-secret",
+           "url": "https://example.com/test"
+         }'
+
+curl -X POST "http://localhost:8000/solve" \
+     -H "Content-Type: application/json" \
+     -d '{
+           "email": "your-email@example.com",
+           "secret": "Vg@iit_2025",
+           "url": "https://tds-llm-analysis.s-anand.net/demo"
+         }'
+
+
+curl -X POST "https://tds-llm-analysis.s-anand.net/submit" \
+     -H "Content-Type: application/json" \
+     -d '{
+            "email": "your email",
+            "secret": "your secret",
+            "url": "https://tds-llm-analysis.s-anand.net/demo",
+            "answer": "anything you want"
+        }'
+
+curl -X POST "https://tds-llm-analysis.s-anand.net/submit" \
+     -H "Content-Type: application/json" \
+     -d '{
+            "email": "your email",
+            "secret": "your secret",
+            "url": "https://example.com/test",
+            "answer": "anything you want"
+        }'
+
+
+        
+
+curl -X POST "http://localhost:8000/solve" \
+     -H "Content-Type: application/json" \
+     -d '{
+           "email": "your-email@example.com",
+           "secret": "Vg@iit_2025",
+           "url": "https://en.wikipedia.org/wiki/Main_Page"
+         }'
