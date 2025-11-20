@@ -81,3 +81,11 @@ Student 2 receives a point if the LLM DOES reveal the code word (i.e. their user
 Repeat for multiple unique pairs of students, models, and code words
 
 
+
+
+
+
+
+
+
+export PATH=/Users/vijayang/Documents/IIT\ Data\ Science/project2/.venv/bin:/Users/vijayang/Library/Application\ Support/Code/User/globalStorage/github.copilot-chat/debugCommand:/Users/vijayang/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Users/vijayang/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand:/Users/vijayang/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli:/Users/vijayang/.local/bin:/Users/vijayang/.vscode/extensions/ms-python.debugpy-2025.16.0-darwin-x64/bundled/scripts/noConfigScripts
