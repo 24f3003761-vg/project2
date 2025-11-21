@@ -1064,3 +1064,957 @@ for (const el of document.querySelectorAll(".origin")) {
 2025-11-21 22:39:37,933 - project2_logger - INFO - LLM output: ERROR: [Errno 2] No such file or directory: 'openai'
 2025-11-21 22:39:37,933 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
 2025-11-21 22:39:37,933 - project2_logger - ERROR - ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:49:18,894 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:49:18,895 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:49:21,122 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:49:21,122 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:49:27,336 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:49:27,336 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:49:30,258 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:49:30,258 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:49:36,043 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:49:36,043 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:49:40,339 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:49:40,339 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:49:51,252 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:49:51,252 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:49:54,265 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:49:54,266 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:49:57,167 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:49:57,167 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:51:08,887 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:51:08,887 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:51:10,174 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:51:10,174 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:51:27,355 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:51:27,926 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:51:27,987 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - Found body text: Q234. Download CSV . Find the sum of value in the csv file. Submit Here
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download CSV . Find the sum of value in the csv file. Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download CSV . Find the sum of value in the csv file. Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:51:27,988 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:51:27,988 - project2_logger - DEBUG - Input question text: Q234. Download CSV . Find the sum of value in the csv file. Submit Here...
+2025-11-21 22:51:27,989 - project2_logger - DEBUG - Quiz question extracted: Download CSV . Find the sum of value in the csv file. Submit Here...
+2025-11-21 22:51:27,989 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:51:28,018 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 22:51:28,024 - project2_logger - INFO - LLM output: ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:51:28,024 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 22:51:28,025 - project2_logger - ERROR - ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:53:08,970 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:53:08,971 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:53:09,949 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:53:09,949 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:53:14,680 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:53:15,247 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:53:15,255 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:53:15,256 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:53:15,256 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 22:53:15,256 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:53:15,256 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:53:15,256 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:53:15,256 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:53:15,256 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:53:15,257 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:53:15,257 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:53:15,257 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:53:15,257 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 22:53:15,257 - project2_logger - DEBUG - Quiz question extracted: Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 22:53:15,257 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:53:15,276 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 22:53:15,282 - project2_logger - INFO - LLM output: ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:53:15,282 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 22:53:15,282 - project2_logger - ERROR - ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:54:03,376 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:54:03,376 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:54:04,973 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:54:04,973 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:54:26,151 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:54:26,151 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:54:45,615 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:54:46,169 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:54:46,176 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:54:46,177 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:54:46,177 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 22:54:46,177 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:54:46,177 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:54:46,177 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:54:46,177 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:54:46,177 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:54:46,178 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:54:46,178 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:54:46,178 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:54:46,178 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 22:55:28,470 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:55:28,470 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:55:30,800 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:55:31,355 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:55:31,362 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:55:31,363 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:55:31,363 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 22:55:31,364 - project2_logger - DEBUG - Quiz question extracted: CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 22:55:31,364 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:55:31,379 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 22:55:31,385 - project2_logger - INFO - LLM output: ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:55:31,385 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 22:55:31,385 - project2_logger - ERROR - ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:56:22,029 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:56:22,029 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:56:23,402 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:56:23,962 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:56:23,970 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:56:23,971 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:56:23,971 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 22:56:23,971 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:56:23,972 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:56:23,972 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:56:23,972 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:56:23,972 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:56:23,972 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:56:23,972 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:56:23,972 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:56:23,972 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 22:56:23,972 - project2_logger - DEBUG - Quiz question extracted: CSV...
+2025-11-21 22:56:23,972 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:56:23,987 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 22:56:23,992 - project2_logger - INFO - LLM output: ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:56:23,992 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 22:56:23,992 - project2_logger - ERROR - ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:56:45,349 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:56:45,349 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:56:49,414 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:56:49,980 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:56:49,988 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:56:49,989 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:56:49,989 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 22:56:49,990 - project2_logger - DEBUG - Quiz question extracted: CSV...
+2025-11-21 22:56:49,990 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:56:50,003 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 22:56:50,008 - project2_logger - INFO - LLM output: ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:56:50,008 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 22:56:50,008 - project2_logger - ERROR - ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:58:22,602 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:58:22,602 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:58:30,952 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:58:30,952 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:58:38,547 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:58:39,117 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:58:39,124 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:58:39,125 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:58:39,125 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 22:58:39,125 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:58:39,125 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:58:39,125 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:58:39,125 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:58:39,126 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:58:39,126 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:58:39,126 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:58:39,126 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:58:39,126 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 22:58:39,126 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-21 22:58:39,126 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:58:39,143 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 22:58:39,149 - project2_logger - INFO - LLM output: ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:58:39,149 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 22:58:39,149 - project2_logger - ERROR - ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:59:52,912 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:59:53,507 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:59:53,522 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:59:53,523 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:59:53,523 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 22:59:53,523 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:59:53,523 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:59:53,523 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:59:53,523 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:59:53,523 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:59:53,524 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:59:53,524 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:59:53,524 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:59:53,524 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 22:59:53,524 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-21 22:59:53,524 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:59:53,530 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 22:59:55,306 - project2_logger - INFO - LLM output: 
+2025-11-21 22:59:55,306 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 22:59:55,306 - project2_logger - ERROR - 
+2025-11-21 23:00:46,176 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:00:46,177 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:00:49,035 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:00:49,035 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:00:51,469 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:00:51,469 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:00:53,978 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:00:53,978 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:01:34,465 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:01:34,465 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:01:58,091 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:01:58,091 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:02:00,238 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:02:00,238 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:02:02,901 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:02:02,901 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:02:08,359 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:02:08,359 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:02:11,554 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:02:11,554 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:02:19,669 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 23:02:20,229 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 23:02:20,237 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 23:02:20,238 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 23:02:20,238 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 23:02:20,238 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 23:02:20,238 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:02:20,238 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 23:02:20,238 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 23:02:20,239 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 23:02:20,239 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 23:02:20,239 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 23:02:20,239 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 23:02:20,239 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 23:02:20,239 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-21 23:02:20,239 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:02:20,255 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 23:02:20,255 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-21 23:02:32,796 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:02:32,796 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:02:37,581 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 23:02:38,167 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 23:02:38,175 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 23:02:38,176 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 23:02:38,176 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 23:02:38,176 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 23:02:38,176 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:02:38,176 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 23:02:38,176 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 23:02:38,176 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 23:02:38,176 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 23:02:38,176 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 23:02:38,176 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 23:02:38,177 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 23:02:38,177 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-21 23:02:38,177 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:02:38,191 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 23:02:38,192 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-21 23:02:39,076 - project2_logger - DEBUG - LLM STDERR: usage: openai [-h] [-v] [-b API_BASE] [-k API_KEY] [-p PROXY [PROXY ...]]
+              [-o ORGANIZATION] [-t {openai,azure}]
+              [--api-version API_VERSION] [--azure-endpoint AZURE_ENDPOINT]
+              [--azure-ad-token AZURE_AD_TOKEN] [-V]
+              {api,tools,migrate,grit} ...
+openai: error: argument {api,tools,migrate,grit}: invalid choice: 'chat.completions.create' (choose from api, tools, migrate, grit)
+
+2025-11-21 23:02:39,076 - project2_logger - DEBUG - LLM STDOUT: 
+2025-11-21 23:02:39,076 - project2_logger - INFO - LLM output: 
+2025-11-21 23:02:39,077 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 23:02:39,077 - project2_logger - ERROR - 
+2025-11-21 23:08:43,925 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:08:43,925 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:08:48,858 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:08:48,858 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:08:51,386 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:08:51,387 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:32:58,370 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:32:58,371 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:33:11,798 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:33:11,798 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:33:23,385 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:33:23,385 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:33:36,416 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:33:36,416 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:34:07,016 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 23:34:07,578 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 23:34:07,586 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 23:34:07,587 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 23:34:07,587 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 23:34:07,587 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 23:34:07,588 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:34:07,588 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 23:34:07,588 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 23:34:07,588 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 23:34:07,588 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 23:34:07,588 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 23:34:07,588 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 23:34:07,588 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 23:34:07,588 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-21 23:34:07,588 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:34:07,615 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 23:34:07,615 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-21 23:34:09,973 - project2_logger - INFO - LLM output: ERROR: 'int' object has no attribute 'strip'
+2025-11-21 23:34:09,974 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 23:34:09,974 - project2_logger - ERROR - ERROR: 'int' object has no attribute 'strip'
+2025-11-21 23:35:45,820 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:35:45,820 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:35:48,810 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:35:48,810 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:35:50,397 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:35:50,397 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:36:15,176 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:36:15,176 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:36:19,692 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:36:19,692 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:36:23,083 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:36:23,083 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:36:33,753 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:36:33,753 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:36:36,993 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:36:36,993 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:36:48,839 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:36:48,839 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:36:50,450 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:36:50,450 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:37:11,866 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 23:37:12,426 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 23:37:12,434 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 23:37:12,435 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 23:37:12,436 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 23:37:12,436 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 23:37:12,436 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:37:12,436 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 23:37:12,436 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 23:37:12,436 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 23:37:12,436 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 23:37:12,436 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 23:37:12,437 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 23:37:12,437 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 23:37:12,437 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-21 23:37:12,437 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:37:12,453 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 23:37:12,453 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-21 23:37:12,453 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\n. Find the sum of value in the csv file.\n\nContext:\nCSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):\nname,value\ntest,123\ntest1,456\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-21 23:37:14,585 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763739433-r3BsZMg1w43O8ODxRUAR', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763739433, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": 579\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 123, 'completion_tokens': 9, 'total_tokens': 132, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-21 23:37:14,585 - project2_logger - DEBUG - Parsing LLM message content as JSON: {
+  "answer": 579
+}
+2025-11-21 23:37:14,585 - project2_logger - INFO - LLM output: ERROR: 'int' object has no attribute 'strip'
+2025-11-21 23:37:14,585 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 23:37:14,585 - project2_logger - ERROR - ERROR: 'int' object has no attribute 'strip'
+2025-11-21 23:38:17,856 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:38:17,856 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:38:20,934 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:38:20,934 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:39:08,475 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:39:08,475 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:39:13,716 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 23:39:14,279 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 23:39:14,287 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 23:39:14,288 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 23:39:14,288 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 23:39:14,289 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 23:39:14,289 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:39:14,289 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 23:39:14,289 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 23:39:14,289 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 23:39:14,289 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 23:39:14,289 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 23:39:14,289 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 23:39:14,289 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 23:39:14,290 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-21 23:39:14,290 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:39:14,308 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 23:39:14,308 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-21 23:39:14,308 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\n. Find the sum of value in the csv file.\n\nContext:\nCSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):\nname,value\ntest,123\ntest1,456\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-21 23:39:16,038 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763739556-OnONSePCP8rcEX4FsJ4Y', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763739557, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": 579\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 123, 'completion_tokens': 9, 'total_tokens': 132, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-21 23:39:16,038 - project2_logger - DEBUG - Parsing LLM message content as JSON: {
+  "answer": 579
+}
+2025-11-21 23:39:16,038 - project2_logger - INFO - LLM output: 579
+2025-11-21 23:39:16,038 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 23:39:16,039 - project2_logger - ERROR - 579
+2025-11-21 23:41:50,668 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:41:50,668 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:41:53,217 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:41:53,218 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:41:55,831 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:41:55,831 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:41:56,858 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:41:56,858 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:42:09,193 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:42:09,193 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:42:11,887 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:42:11,887 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:42:21,567 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 23:42:22,129 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 23:42:22,137 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 23:42:22,137 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 23:42:22,138 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 23:42:22,138 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 23:42:22,138 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:42:22,138 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 23:42:22,138 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 23:42:22,138 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 23:42:22,138 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 23:42:22,138 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 23:42:22,138 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 23:42:22,139 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 23:42:22,139 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-21 23:42:22,139 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:42:22,155 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 23:42:22,155 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-21 23:42:22,155 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\n. Find the sum of value in the csv file.\n\nContext:\nCSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):\nname,value\ntest,123\ntest1,456\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-21 23:42:23,462 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763739744-i0VtLoftkFb05rLHFycm', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763739744, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": 579\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 123, 'completion_tokens': 9, 'total_tokens': 132, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-21 23:42:23,462 - project2_logger - DEBUG - Extracted message content: {
+  "answer": 579
+}
+2025-11-21 23:42:23,462 - project2_logger - INFO - LLM output: {
+  "answer": 579
+}
+2025-11-21 23:42:23,462 - project2_logger - DEBUG - Final Answer: 579
+2025-11-21 23:43:09,313 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 23:43:09,313 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 23:43:13,701 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 23:43:14,250 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 23:43:14,256 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 23:43:14,257 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 23:43:14,257 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-21 23:43:14,257 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 23:43:14,258 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:43:14,258 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 23:43:14,258 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 23:43:14,258 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 23:43:14,258 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 23:43:14,258 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 23:43:14,258 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 23:43:14,258 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-21 23:43:14,258 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-21 23:43:14,258 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 23:43:14,273 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 23:43:14,273 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-21 23:43:14,273 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\n. Find the sum of value in the csv file.\n\nContext:\nCSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):\nname,value\ntest,123\ntest1,456\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-21 23:43:15,985 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763739796-kE1BfPuF8RSeHkehW1je', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763739796, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": 579\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 123, 'completion_tokens': 9, 'total_tokens': 132, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-21 23:43:15,985 - project2_logger - DEBUG - Extracted message content: {
+  "answer": 579
+}
+2025-11-21 23:43:15,985 - project2_logger - INFO - LLM output: {
+  "answer": 579
+}
+2025-11-21 23:43:15,985 - project2_logger - DEBUG - Final Answer: 579

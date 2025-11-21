@@ -84,7 +84,7 @@ async def solve(request: Request):
     return JSONResponse(
         status_code=200,
         content={
-            "correct": True if len(answer)>0 else False,
+            "correct": True if answer!="" else False,
             "reason": "",
             "url": url,
             "email": email,
@@ -135,6 +135,9 @@ def solve_quiz(html: str):
     display_text = ""
     submit_link = ""
 
+    body_text = soup.body.get_text("|", strip=True)
+    logger.debug(f"Found body text: {body_text}")
+
     for link in soup.find_all("a", href=True):
         href = link["href"]
         logger.debug(f"Found link [{href}]")
@@ -142,8 +145,6 @@ def solve_quiz(html: str):
 #            file_name = unquote(file_url_to_path(href))
             file_name = unquote(href)
             logger.debug(f"Found file name: {file_name}")
-            display_text = link.get_text(strip=True)
-            logger.debug(f"Found display text: {display_text}")
         if href.endswith("submit"):
             submit_link = unquote(href)
             logger.debug(f"Found submit link [{href}]")
@@ -159,7 +160,7 @@ def solve_quiz(html: str):
     # df = load_file_to_dataframe(file_name)
     # parsed_dict("file_as_df") = df
     parsed_dict["file_name"] = file_name
-    parsed_dict["display_text"] = display_text
+    parsed_dict["display_text"] = body_text
     parsed_dict["submit_link"] = submit_link
     logger.debug(f"Parsed Dictionary \n [{parsed_dict}]")
 
