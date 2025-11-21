@@ -1,0 +1,1066 @@
+2025-11-21 09:19:33,869 - project2_logger - INFO - This will be written to app.log
+2025-11-21 09:19:33,869 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:19:48,217 - project2_logger - INFO - This will be written to project.log
+2025-11-21 09:19:48,217 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:19:49,141 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:19:49,141 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:20:09,246 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:20:09,247 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:20:17,923 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:20:17,923 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:20:51,263 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:20:51,263 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:20:54,319 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:20:54,319 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:21:10,440 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:21:10,440 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:21:11,594 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:21:11,609 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:21:13,485 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:21:13,486 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:21:19,206 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:21:19,206 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:21:24,028 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:21:24,029 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:21:42,662 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:21:42,663 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:21:44,707 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:21:44,707 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:21:51,157 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:21:51,158 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:21:53,242 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:21:53,242 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:22:18,133 - project2_logger - DEBUG - <html><head></head><body>POST this JSON to <span class="origin">https://tds-llm-analysis.s-anand.net</span>/submit
+
+<pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+
+<script type="module">
+for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+</script>
+</body></html>
+2025-11-21 09:22:18,134 - project2_logger - DEBUG - <html>
+ <head>
+ </head>
+ <body>
+  POST this JSON to
+  <span class="origin">
+   https://tds-llm-analysis.s-anand.net
+  </span>
+  /submit
+  <pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+  <script type="module">
+   for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+  </script>
+ </body>
+</html>
+
+2025-11-21 09:25:54,770 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:25:54,770 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:25:55,708 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:25:55,708 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:26:00,159 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:26:00,159 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:26:27,994 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:26:27,994 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:26:32,226 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:26:32,226 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:26:34,893 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:26:34,893 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:26:39,145 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:26:39,145 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:26:49,638 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:26:49,638 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:26:51,799 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:26:51,799 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:26:54,491 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:26:54,491 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:26:55,759 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:26:55,759 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:30:30,247 - project2_logger - DEBUG - <html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT\ Data\ Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>
+2025-11-21 09:30:30,248 - project2_logger - DEBUG - <html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT\ Data\ Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+
+2025-11-21 09:31:20,866 - project2_logger - DEBUG - <html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT\ Data\ Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>
+2025-11-21 09:31:20,867 - project2_logger - DEBUG - <html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT\ Data\ Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+
+2025-11-21 09:53:30,394 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:53:30,397 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:53:31,610 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:53:31,610 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:53:43,235 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:53:43,235 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:53:47,330 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:53:47,330 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:53:49,617 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:53:49,617 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:53:50,550 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:53:50,550 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:54:02,845 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:54:02,846 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:54:08,430 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:54:08,431 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:54:16,878 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:54:16,878 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:54:20,176 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:54:20,176 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:54:22,440 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:54:22,440 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:54:54,872 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:54:54,872 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:55:06,461 - project2_logger - DEBUG - <html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+
+2025-11-21 09:56:07,580 - project2_logger - DEBUG - <html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT\ Data\ Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+
+2025-11-21 09:56:36,472 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:56:36,472 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:56:40,633 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 09:56:40,633 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 09:56:49,655 - project2_logger - DEBUG - <html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT\ Data\ Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+
+2025-11-21 09:58:31,928 - project2_logger - DEBUG - <html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT\ Data\ Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+
+2025-11-21 10:00:30,096 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:00:30,096 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:00:34,051 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:00:34,051 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:01:03,569 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:01:03,570 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:01:04,954 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:01:04,954 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:01:11,759 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:01:11,759 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:01:14,080 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:01:14,080 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:03:33,731 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:03:34,299 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:03:34,321 - project2_logger - DEBUG - <html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+
+2025-11-21 10:04:34,139 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:04:34,139 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:04:37,878 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:04:37,878 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:04:39,428 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:04:39,428 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:04:43,309 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:04:43,309 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:04:45,463 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:04:45,464 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:04:51,109 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:04:51,109 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:04:52,058 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:04:52,058 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:04:57,240 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:04:57,799 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:04:57,806 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:04:57,807 - project2_logger - DEBUG - <html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+
+2025-11-21 10:07:06,484 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:07:06,485 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:07:13,501 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:07:14,067 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:07:14,074 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:07:14,075 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:08:47,751 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:08:47,751 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:09:05,036 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:09:05,036 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:09:14,111 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:09:14,684 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:09:14,692 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:09:14,693 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:09:14,693 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 10:09:52,983 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:09:52,983 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:09:56,676 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:09:56,676 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:09:59,948 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:09:59,949 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:10:04,931 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:10:04,931 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:10:09,092 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:10:09,639 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:10:09,645 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:10:09,645 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:10:09,645 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 10:10:09,646 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv
+2025-11-21 10:10:39,239 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:10:39,239 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:10:45,690 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:10:45,690 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:11:57,783 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:11:57,783 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:12:00,888 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:12:00,888 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:12:53,801 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:12:53,801 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:13:07,287 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:13:07,850 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:13:07,857 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:13:07,858 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:13:07,858 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 10:13:07,858 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 10:15:05,789 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:15:05,790 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:15:12,414 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:15:12,414 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:15:20,374 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:15:20,374 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:15:22,760 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:15:22,760 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:16:21,049 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:16:21,049 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:16:39,012 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:16:39,012 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:16:50,539 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:16:50,540 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:16:55,896 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:16:55,896 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:16:57,454 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:16:57,454 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:16:58,418 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:16:58,419 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:17:16,690 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:17:17,252 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:17:17,261 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:17:17,261 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:17:17,262 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 10:17:17,262 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 10:17:17,273 - project2_logger - DEBUG - Loaded DataFrame with shape:[(2, 2)]
+2025-11-21 10:17:38,857 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:17:38,857 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:17:55,156 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:17:55,157 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:17:58,675 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:17:59,237 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:17:59,245 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:17:59,245 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:17:59,245 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 10:17:59,246 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 10:17:59,257 - project2_logger - DEBUG - Loaded DataFrame with shape:[<bound method NDFrame.to_json of     name   value
+0   test     123
+1  test1     456>]
+2025-11-21 10:18:21,106 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:18:21,106 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:18:25,445 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:18:26,005 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:18:26,012 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:18:26,013 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:18:26,013 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 10:18:26,013 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 10:18:26,018 - project2_logger - DEBUG - Loaded DataFrame with shape:[{"name":{"0":"test","1":"test1"}," value":{"0":123,"1":456}}]
+2025-11-21 10:18:51,843 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:18:52,409 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:18:52,416 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:18:52,416 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:18:52,416 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 10:18:52,416 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 10:18:52,418 - project2_logger - DEBUG - Loaded DataFrame with shape:[{"name":{"0":"test","1":"test1"},"value":{"0":123,"1":456}}]
+2025-11-21 10:20:35,862 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:20:35,862 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:20:38,256 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:20:38,256 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:20:39,214 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:20:39,214 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:20:50,198 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:20:50,199 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:20:52,767 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:20:52,767 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:20:56,062 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:20:56,062 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:20:57,494 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:20:57,494 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:21:03,352 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:21:03,353 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:21:12,471 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:21:13,041 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:21:13,051 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:21:13,051 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:21:13,051 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 10:21:13,052 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 10:21:13,056 - project2_logger - DEBUG - Loaded DataFrame with shape:[{"name":{"0":"test","1":"test1"},"value":{"0":123,"1":456}}]
+2025-11-21 10:21:13,057 - project2_logger - DEBUG - Total Amount [579]
+2025-11-21 10:21:42,629 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:21:42,630 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:21:44,892 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:21:44,892 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:21:49,155 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:21:49,155 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:21:52,025 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:21:52,025 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:21:55,348 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:21:55,348 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:22:04,218 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:22:04,219 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:22:05,176 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:22:05,176 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:22:06,150 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:22:06,150 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:22:08,171 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 10:22:08,740 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 10:22:08,748 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+
+</body></html>]
+2025-11-21 10:22:08,748 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+ </body>
+</html>
+]
+2025-11-21 10:22:08,749 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 10:22:08,749 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 10:22:08,753 - project2_logger - DEBUG - Loaded DataFrame with shape:[{"name":{"0":"test","1":"test1"},"value":{"0":123,"1":456}}]
+2025-11-21 10:22:08,753 - project2_logger - DEBUG - Total Amount [579]
+2025-11-21 10:22:50,094 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:22:50,094 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:23:16,153 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:23:16,154 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:23:23,766 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:23:23,766 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:23:34,662 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:23:34,662 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:23:37,327 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:23:37,327 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:24:00,727 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:24:00,727 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 10:24:05,760 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 10:24:05,760 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:14:30,077 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:14:30,077 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:14:31,071 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:14:31,071 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:18:24,972 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:18:24,973 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:18:36,982 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:18:36,982 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:18:40,379 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:18:40,379 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:18:43,132 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:18:43,132 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:19:04,548 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:19:04,548 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:19:26,103 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:19:26,104 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:19:28,665 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:19:28,665 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:19:45,666 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:19:45,666 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:19:46,593 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:19:46,593 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:19:47,502 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:19:47,502 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:19:52,529 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:19:52,529 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:15,018 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:15,018 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:21,268 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:21,268 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:22,595 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:22,596 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:25,462 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:25,462 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:28,383 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:28,384 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:31,896 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:31,896 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:33,904 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:33,904 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:38,717 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:38,717 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:47,485 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:47,485 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:48,685 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:48,685 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:49,652 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:49,652 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:54,932 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:54,932 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:20:57,358 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:20:57,358 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:21:00,638 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:21:00,638 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:21:05,574 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:21:05,574 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:21:06,578 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:21:06,578 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:21:11,907 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:21:11,908 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:21:13,269 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:21:13,269 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:21:14,196 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:21:14,196 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:27:23,214 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:27:23,215 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:27:25,489 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:27:25,489 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:27:31,653 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:27:31,653 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:32:49,021 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:32:49,022 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:32:52,538 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:32:52,538 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:32:58,988 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:32:58,989 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:33:00,585 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:33:00,585 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:33:02,156 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:33:02,156 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:33:03,139 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:33:03,139 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:34:17,716 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:34:17,716 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:34:26,565 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:34:26,565 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:34:28,330 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:34:28,330 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:34:32,584 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:34:32,584 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:34:41,042 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:34:41,042 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:35:10,224 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 21:35:10,788 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 21:35:10,797 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 21:35:10,797 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 21:35:10,797 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 21:35:10,798 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 21:35:10,798 - project2_logger - DEBUG - Found display text: Download CSV
+2025-11-21 21:36:29,460 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:36:29,460 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:36:30,463 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:36:30,463 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:36:50,226 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:36:50,227 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:36:53,396 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:36:53,396 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:36:56,176 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:36:56,176 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:36:58,985 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:36:58,985 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:37:01,481 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:37:01,481 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:37:07,371 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:37:07,372 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:37:18,029 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:37:18,029 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:37:20,889 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:37:20,889 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:37:36,376 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 21:37:36,936 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 21:37:36,945 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 21:37:36,947 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 21:37:36,947 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 21:37:36,947 - project2_logger - DEBUG - Found file name: /Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 21:37:36,947 - project2_logger - DEBUG - Found display text: Download CSV
+2025-11-21 21:37:36,947 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 21:37:36,948 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 21:37:36,967 - project2_logger - DEBUG - Loaded DataFrame with shape:[{"name":{"0":"test","1":"test1"},"value":{"0":123,"1":456}}]
+2025-11-21 21:37:36,968 - project2_logger - DEBUG - Total Amount [579]
+2025-11-21 21:39:29,261 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:39:29,262 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:39:33,635 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:39:33,635 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:39:52,891 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:39:52,891 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:39:55,827 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:39:55,827 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:39:57,460 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:39:57,460 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:39:58,475 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:39:58,475 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:40:00,385 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:40:00,385 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:40:03,721 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:40:03,721 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:40:05,791 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:40:05,792 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:40:08,954 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:40:08,954 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:40:12,163 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:40:12,163 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:40:20,284 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:40:20,284 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:40:35,828 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:40:35,828 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:42:52,790 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:42:52,791 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:17,243 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:17,244 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:21,222 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:21,222 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:25,656 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:25,656 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:32,178 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:32,178 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:37,565 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:37,565 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:39,370 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:39,370 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:40,594 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:40,594 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:42,815 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:42,815 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:44,229 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:44,229 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:51,751 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:51,751 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:54,770 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:54,770 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:44:59,559 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:44:59,559 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:45:07,605 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:45:07,605 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:45:12,759 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:45:12,759 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 21:45:28,410 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 21:45:28,411 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:23:32,731 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:23:32,731 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:23:40,342 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:23:40,907 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:23:40,915 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:23:40,916 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:23:40,916 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:23:40,916 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:23:40,916 - project2_logger - DEBUG - Found display text: Download CSV
+2025-11-21 22:23:40,916 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:23:40,916 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:23:40,916 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Download CSV', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:24:44,491 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:24:44,491 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:25:20,547 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:25:20,548 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:25:28,396 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:25:28,396 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:25:33,758 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:25:33,758 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:25:37,860 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:25:37,860 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:25:40,962 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:25:40,963 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:25:44,333 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:25:44,334 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:25:45,860 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:25:45,860 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:25:47,275 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:25:47,275 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:25:52,004 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:25:52,004 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:26:06,245 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:26:06,245 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:26:27,994 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:26:27,995 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:26:31,482 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:26:31,482 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:26:33,283 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:26:33,283 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:26:35,332 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:26:35,332 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:26:40,426 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:26:40,426 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:26:51,766 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:26:51,766 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:27:01,076 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:27:01,076 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:27:11,275 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:27:11,275 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:27:23,743 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:27:23,743 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:27:45,752 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:27:45,752 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:27:53,099 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:27:53,099 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:27:58,938 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:27:58,939 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:28:01,695 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:28:01,695 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:28:20,656 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:28:20,656 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:28:21,648 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:28:21,648 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:28:25,120 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:28:25,120 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:29:51,250 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:29:51,250 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:29:53,444 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:29:53,444 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:29:55,660 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:29:55,660 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:30:13,986 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:30:14,548 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:30:14,556 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:30:14,557 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:30:14,557 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:30:14,558 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:30:14,558 - project2_logger - DEBUG - Found display text: Download CSV
+2025-11-21 22:30:14,558 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:30:14,558 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:30:14,558 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Download CSV', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:30:14,558 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Download CSV', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:30:14,558 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:30:14,558 - project2_logger - DEBUG - Final Answer: <coroutine object create_prompt_and_call_llm at 0x11339ee30>
+2025-11-21 22:33:20,655 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:33:20,656 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:33:40,831 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:33:40,831 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:33:53,100 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:33:53,100 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:34:14,106 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:34:14,669 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:34:14,676 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:34:14,677 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:34:14,677 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:34:14,678 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:34:14,678 - project2_logger - DEBUG - Found display text: Download CSV
+2025-11-21 22:34:14,678 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:34:14,678 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:34:14,678 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Download CSV', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:34:14,678 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Download CSV', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:34:14,678 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:34:14,678 - project2_logger - DEBUG - Final Answer: <coroutine object create_prompt_and_call_llm at 0x1104caf80>
+2025-11-21 22:34:35,286 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:34:35,286 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:34:37,198 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:34:37,198 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:34:38,815 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:34:38,815 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:34:43,746 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:34:44,314 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:34:44,322 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:34:44,322 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:34:44,323 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:34:44,323 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:34:44,323 - project2_logger - DEBUG - Found display text: Download CSV
+2025-11-21 22:34:44,323 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:34:44,323 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:34:44,323 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Download CSV', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:34:44,323 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Download CSV', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:34:44,323 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:34:44,323 - project2_logger - DEBUG - Final Answer: <coroutine object create_prompt_and_call_llm at 0x11210af80>
+2025-11-21 22:35:07,753 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:35:07,753 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:35:09,481 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:35:09,481 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:35:10,776 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:35:10,776 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:36:29,505 - project2_logger - INFO - This will be written to project2.log
+2025-11-21 22:36:29,505 - project2_logger - ERROR - Errors also go to the log file
+2025-11-21 22:36:33,392 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:36:33,948 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:36:33,955 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">Download CSV</a>
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:36:33,956 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   Download CSV
+  </a>
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Found display text: Download CSV
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Download CSV', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Download CSV', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:36:33,957 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Input question text: Download CSV...
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Quiz question extracted: Download CSV...
+2025-11-21 22:36:33,957 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:36:34,001 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 22:36:34,010 - project2_logger - INFO - LLM output: ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:36:34,011 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 22:36:34,011 - project2_logger - ERROR - ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:39:37,352 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-21 22:39:37,916 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-21 22:39:37,923 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - Found display text: CSV
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'CSV', 'submit_link': 'http://example.com/submit'}]
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'CSV', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-21 22:39:37,924 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-21 22:39:37,924 - project2_logger - DEBUG - Input question text: CSV...
+2025-11-21 22:39:37,925 - project2_logger - DEBUG - Quiz question extracted: CSV...
+2025-11-21 22:39:37,925 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-21 22:39:37,928 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-21 22:39:37,933 - project2_logger - INFO - LLM output: ERROR: [Errno 2] No such file or directory: 'openai'
+2025-11-21 22:39:37,933 - project2_logger - ERROR - Failed to parse JSON from LLM. Raw output:
+2025-11-21 22:39:37,933 - project2_logger - ERROR - ERROR: [Errno 2] No such file or directory: 'openai'

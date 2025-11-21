@@ -5,14 +5,44 @@ import re
 from bs4 import BeautifulSoup
 # import httpx
 import os
+from urllib.parse import urlparse
+from urllib.parse import unquote
+import pandas as pd
+import pdfplumber
+import logging
+from quiz_solver import create_prompt_and_call_llm
+# ============================
 
+# Logger Setup
+logger = logging.getLogger("project2_logger")
+logger.setLevel(logging.DEBUG)
 
+# Create file handler
+fh = logging.FileHandler("project2.log")
+fh.setLevel(logging.DEBUG)
+
+# Create formatter
+formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+fh.setFormatter(formatter)
+
+# Add handler to logger
+logger.addHandler(fh)
+
+# Example log messages
+logger.info("This will be written to project2.log")
+logger.error("Errors also go to the log file")
+
+# ============================
+# FastAPI App
+# ============================
 app = FastAPI()
 
 # The secret you submitted in the Google Form
 VALID_SECRET = os.getenv("STUDENT_SECRET", "Vg@iit_2025")
 
-
+# ============================
+# API Endpoint
+# ============================
 @app.post("/solve")
 async def solve(request: Request):
     # --- Validate JSON ---
@@ -36,15 +66,25 @@ async def solve(request: Request):
 
     # -------- Render with headless browser --------
     rendered_html = await fetch_rendered_dom(url)
+    logger.debug(f"Rendered HTML [{rendered_html}]")
 
     # -------- Solve quiz from rendered DOM --------
-    answer = solve_quiz(rendered_html)
+    scrapped_data = solve_quiz(rendered_html)
+    scrapped_data["email"] = email
+    scrapped_data["secret"] = secret
+    scrapped_data["url"] = url
+    logger.debug(f"Scrapped Data \n [{scrapped_data}]")
 
+    # -------- Create prompt and call LLM --------
+    logger.debug("Before calling create_prompt_and_call_llm")
+    answer = create_prompt_and_call_llm(scrapped_data, logger)
+
+    logger.debug(f"Final Answer: {answer}")
 
     return JSONResponse(
         status_code=200,
         content={
-            "correct": True if answer!="Could not find #result" > 0 else False,
+            "correct": True if len(answer)>0 else False,
             "reason": "",
             "url": url,
             "email": email,
@@ -61,6 +101,7 @@ async def fetch_rendered_dom(url: str) -> str:
         browser = await p.chromium.launch(headless=True)
         page = await browser.new_page()
 
+        logger.debug(f"Navigating to URL: {url}")
         try:
             await page.goto(url, wait_until="networkidle")
             # Extract the full rendered HTML after JS executes
@@ -68,6 +109,7 @@ async def fetch_rendered_dom(url: str) -> str:
         finally:
             await browser.close()
 
+        logger.debug("Fetched rendered DOM successfully")
         return content
 
 # ============================
@@ -86,18 +128,84 @@ def solve_quiz(html: str):
     """
 
     soup = BeautifulSoup(html, "html.parser")
+    logger.debug(f"HTML Parsed in Soup [{soup.prettify()}]")
 
-    # The sample quiz stores the decoded content inside #result
-    result_div = soup.select_one("#result")
-    if not result_div:
-        return "Could not find #result"
+    # Find all links that start with file://
+    file_name = ""
+    display_text = ""
+    submit_link = ""
 
-    text = result_div.get_text(separator="\n")
+    for link in soup.find_all("a", href=True):
+        href = link["href"]
+        logger.debug(f"Found link [{href}]")
+        if href.startswith("file://"):
+#            file_name = unquote(file_url_to_path(href))
+            file_name = unquote(href)
+            logger.debug(f"Found file name: {file_name}")
+            display_text = link.get_text(strip=True)
+            logger.debug(f"Found display text: {display_text}")
+        if href.endswith("submit"):
+            submit_link = unquote(href)
+            logger.debug(f"Found submit link [{href}]")
 
-    # For demonstration: find an integer in the text
-    match = re.search(r"answer\"\s*:\s*(\d+)", text)
-    if match:
-        return int(match.group(1))
+    parsed_dict = {}
 
-    # Placeholder — adapt for your real quiz logic
-    return text.strip()
+    # if not os.path.exists(file_name):
+        # raise Exception(f"File not found locally: {file_name}")
+    #    parsed_dict("file_name") = "None"
+    #else:
+    #    parsed_dict("file_name") = file_name
+    
+    # df = load_file_to_dataframe(file_name)
+    # parsed_dict("file_as_df") = df
+    parsed_dict["file_name"] = file_name
+    parsed_dict["display_text"] = display_text
+    parsed_dict["submit_link"] = submit_link
+    logger.debug(f"Parsed Dictionary \n [{parsed_dict}]")
+
+    return parsed_dict
+
+    # df["value"] = pd.to_numeric(df["value"], errors="coerce")  # Non-numeric values become NaN
+    # total = df["value"].sum()
+    # logger.debug(f"Total Amount [{total}]")
+    # return str(total)
+
+# ----------------------------------------------------
+# Download file and return path:// URL → local path
+# ----------------------------------------------------
+def file_url_to_path(file_url):
+    parsed = urlparse(file_url)
+    path = parsed.path
+
+    return path
+
+# ----------------------------------------------------
+# READ FILE INTO PANDAS
+# ----------------------------------------------------
+def load_file_to_dataframe(path):
+    ext = os.path.splitext(path)[1].lower()
+
+    if ext == ".csv":
+        return pd.read_csv(path)
+
+    elif ext in [".xls", ".xlsx"]:
+        return pd.read_excel(path)
+
+    elif ext == ".json":
+        return pd.read_json(path)
+
+    elif ext == ".txt":
+        return pd.read_csv(path, delimiter="\t")
+
+    elif ext == ".pdf":
+        text = ""
+        with pdfplumber.open(path) as pdf:
+            for page in pdf.pages:
+                text += page.extract_text() + "\n"
+        # You decide how to parse text → structured data
+        return pd.DataFrame({"text": [text]})
+
+    else:
+        raise Exception(f"Unsupported file type: {ext}")
+
+

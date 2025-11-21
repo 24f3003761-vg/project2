@@ -41,5 +41,22 @@ curl -X POST "http://localhost:8000/solve" \
      -d '{
            "email": "your-email@example.com",
            "secret": "Vg@iit_2025",
-           "url": "https://en.wikipedia.org/wiki/Main_Page"
+           "url": "http://localhost:8001/sampletest.html"
+         }'
+
+
+curl -X POST "https://cost-ins-maintained-pins.trycloudflare.com/solve" \
+     -H "Content-Type: application/json" \
+     -d '{
+           "email": "your-email@example.com",
+           "secret": "Vg@iit_2025",
+           "url": "https://tds-llm-analysis.s-anand.net/demo"
+         }'
+
+curl -X POST "https://gonna-grad-harder-till.trycloudflare.com/solve" \
+     -H "Content-Type: application/json" \
+     -d '{
+           "email": "your-email@example.com",
+           "secret": "Vg@iit_2025",
+           "url": "https://tds-llm-analysis.s-anand.net/demo"
          }'
