@@ -60,3 +60,19 @@ curl -X POST "https://gonna-grad-harder-till.trycloudflare.com/solve" \
            "secret": "Vg@iit_2025",
            "url": "https://tds-llm-analysis.s-anand.net/demo"
          }'
+
+curl -X POST "https://moldy-tranquilly-mitchel.ngrok-free/solve" \
+     -H "Content-Type: application/json" \
+     -d '{
+           "email": "your-email@example.com",
+           "secret": "Vg@iit_2025",
+           "url": "https://tds-llm-analysis.s-anand.net/demo"
+         }'
+
+curl -X POST "http://localhost:8000/solve" \
+     -H "Content-Type: application/json" \
+     -d '{
+           "email": "your-email@example.com",
+           "secret": "Vg@iit_2025",
+           "url": "https://tds-llm-analysis.s-anand.net/demo"
+         }'

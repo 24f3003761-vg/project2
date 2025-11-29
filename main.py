@@ -11,6 +11,7 @@ import pandas as pd
 import pdfplumber
 import logging
 from quiz_solver import create_prompt_and_call_llm
+import requests
 # ============================
 
 # Logger Setup
@@ -81,16 +82,27 @@ async def solve(request: Request):
 
     logger.debug(f"Final Answer: {answer}")
 
-    return JSONResponse(
-        status_code=200,
-        content={
-            "correct": True if answer!="" else False,
-            "reason": "",
-            "url": url,
-            "email": email,
-            "answer": answer
-        }
+    # POST to submit URL
+    nextquiz = submit_answer(
+    submit_url=scrapped_data["submit_link"],
+    email=scrapped_data["email"],
+    quiz_url=scrapped_data["url"],
+    secret="my-secret",
+    answer=answer
     )
+
+    logger.debug(f"Next Quiz Response: {nextquiz}")
+
+    # return JSONResponse(
+    #    status_code=200,
+    #    content={
+    #        "correct": True if answer!="" else False,
+    #        "reason": "",
+    #        "url": url,
+    #        "email": email,
+    #        "answer": answer
+    #    }
+    #)
 
 
 # ============================
@@ -135,7 +147,7 @@ def solve_quiz(html: str):
     display_text = ""
     submit_link = ""
 
-    body_text = soup.body.get_text("|", strip=True)
+    body_text = soup.body.get_text("", strip=True)
     logger.debug(f"Found body text: {body_text}")
 
     for link in soup.find_all("a", href=True):
@@ -208,5 +220,28 @@ def load_file_to_dataframe(path):
 
     else:
         raise Exception(f"Unsupported file type: {ext}")
+
+import httpx
+import asyncio
+
+# ============================
+# Submit Answer
+# ============================
+
+def submit_answer(submit_url, email, secret, answer, quiz_url):
+    logger.debug(f"Submitting answer to {submit_url} with email {email} and answer {answer} for quiz URL {quiz_url}")
+    payload = {
+        "email": email,
+        "secret": secret,
+        "url": quiz_url,
+        "answer": answer
+    }
+    response = requests.post(submit_url, json=payload)
+    #async with httpx.AsyncClient() as client:
+    #    response = await client.post(submit_url, json=payload, timeout=30)
+
+    logger.debug(f"Status: {response.status_code}")
+    logger.debug(f"Response JSON: {response.json()}")
+    return response.json()
 
 

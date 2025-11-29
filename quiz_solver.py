@@ -13,7 +13,7 @@ def create_prompt_and_call_llm(scrapped_dict: dict, logger):
     question_text = scrapped_dict["display_text"]
     logger.debug(f"Input question text: {question_text}...")
     if question_text.lower().startswith("q"):
-        question_text = question_text.split("|")[2].strip()
+        question_text = question_text.split("?")[2].strip()
 
     logger.debug(f"Quiz question extracted: {question_text[:200]}...")
 

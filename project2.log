@@ -2018,3 +2018,1142 @@ Do NOT add extra text.
   "answer": 579
 }
 2025-11-21 23:43:15,985 - project2_logger - DEBUG - Final Answer: 579
+2025-11-22 00:17:21,782 - project2_logger - DEBUG - Navigating to URL: https://tds-llm-analysis.s-anand.net/demo
+2025-11-22 00:17:22,842 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-22 00:17:22,851 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>POST this JSON to <span class="origin">https://tds-llm-analysis.s-anand.net</span>/submit
+
+<pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+
+<script type="module">
+for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+</script>
+</body></html>]
+2025-11-22 00:17:22,855 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  POST this JSON to
+  <span class="origin">
+   https://tds-llm-analysis.s-anand.net
+  </span>
+  /submit
+  <pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+  <script type="module">
+   for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+  </script>
+ </body>
+</html>
+]
+2025-11-22 00:17:22,856 - project2_logger - DEBUG - Found body text: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}
+2025-11-22 00:17:22,856 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': '', 'display_text': 'POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}', 'submit_link': ''}]
+2025-11-22 00:17:22,856 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': '', 'display_text': 'POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}', 'submit_link': '', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'https://tds-llm-analysis.s-anand.net/demo'}]
+2025-11-22 00:17:22,856 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-22 00:17:22,856 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-22 00:17:22,856 - project2_logger - DEBUG - Input question text: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}...
+2025-11-22 00:17:22,856 - project2_logger - DEBUG - Quiz question extracted: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you w...
+2025-11-22 00:17:22,856 - project2_logger - DEBUG - Found local file: 
+2025-11-22 00:17:22,856 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-22 00:17:22,856 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}
+
+Context:
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-22 00:17:22,857 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\nPOST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}\n\nContext:\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-22 00:17:24,556 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763741845-LxKojtKsCXU2GVQpHI6n', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763741845, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": "anything you want"\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 149, 'completion_tokens': 11, 'total_tokens': 160, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-22 00:17:24,556 - project2_logger - DEBUG - Extracted message content: {
+  "answer": "anything you want"
+}
+2025-11-22 00:17:24,556 - project2_logger - INFO - LLM output: {
+  "answer": "anything you want"
+}
+2025-11-22 00:17:24,556 - project2_logger - DEBUG - Final Answer: anything you want
+2025-11-22 00:19:17,402 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:19:17,403 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:19:19,710 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:19:19,710 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:19:25,165 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:19:25,166 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:19:29,444 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:19:29,444 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:19:33,643 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:19:33,643 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:19:35,423 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:19:35,423 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:19:39,808 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:19:39,808 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:20:59,274 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:20:59,274 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:21:45,236 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:21:45,236 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:21:47,334 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:21:47,335 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:21:49,704 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:21:49,704 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:22:28,780 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:22:28,781 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:22:55,261 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:22:55,261 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:22:56,266 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:22:56,266 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:22:59,242 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:22:59,242 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:23:02,228 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:23:02,228 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:23:14,034 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:23:14,034 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:23:15,018 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:23:15,019 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:24:19,811 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:24:19,811 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:24:21,980 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:24:21,980 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:24:49,873 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:24:49,873 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:26:05,471 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:26:05,471 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:26:26,403 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:26:26,403 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:26:39,432 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:26:39,433 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:26:41,196 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:26:41,196 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:26:46,520 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:26:46,520 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:26:47,556 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:26:47,556 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:26:54,555 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:26:54,555 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:31:04,490 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:31:04,490 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:31:07,590 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:31:07,590 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:31:10,525 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:31:10,525 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:31:12,273 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:31:12,273 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:31:13,973 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:31:13,973 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:31:34,433 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:31:34,433 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:31:36,733 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:31:36,733 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:31:53,594 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:31:53,594 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:32:12,435 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:32:12,435 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:32:14,683 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:32:14,683 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:32:16,814 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:32:16,814 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:32:19,086 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:32:19,086 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:32:53,453 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-22 00:32:54,023 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-22 00:32:54,031 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-22 00:32:54,032 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-22 00:32:54,032 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-22 00:32:54,032 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-22 00:32:54,033 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-22 00:32:54,033 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-22 00:32:54,033 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-22 00:32:54,033 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-22 00:32:54,033 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-22 00:32:54,033 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-22 00:32:54,033 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-22 00:32:54,033 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-22 00:32:54,033 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-22 00:32:54,033 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-22 00:32:54,060 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-22 00:32:54,060 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-22 00:32:54,060 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\n. Find the sum of value in the csv file.\n\nContext:\nCSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):\nname,value\ntest,123\ntest1,456\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-22 00:32:55,752 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763742776-Bl4DTBlbpym4qx9MthwE', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763742776, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": 579\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 123, 'completion_tokens': 9, 'total_tokens': 132, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-22 00:32:55,753 - project2_logger - DEBUG - Extracted message content: {
+  "answer": 579
+}
+2025-11-22 00:32:55,753 - project2_logger - INFO - LLM output: {
+  "answer": 579
+}
+2025-11-22 00:32:55,753 - project2_logger - DEBUG - Final Answer: 579
+2025-11-22 00:34:58,901 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:34:58,901 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:16,004 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:16,004 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:19,427 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:19,443 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:20,675 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:20,675 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:23,336 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:23,336 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:29,632 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:29,632 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:36,236 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:36,236 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:39,351 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:39,351 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:41,462 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:41,462 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:42,983 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:42,984 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:50,770 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:50,770 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:54,312 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:54,312 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:35:55,303 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:35:55,303 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:36:01,037 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:36:01,037 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:36:03,355 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:36:03,355 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:36:37,577 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:36:37,577 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:36:49,689 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:36:49,699 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:36:52,587 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:36:52,587 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:36:53,776 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:36:53,776 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:36:56,730 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:36:56,730 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:37:04,351 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:37:04,351 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:37:07,710 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-22 00:37:08,277 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-22 00:37:08,286 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-22 00:37:08,288 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-22 00:37:08,288 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-22 00:37:08,288 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-22 00:37:08,289 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-22 00:37:08,289 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-22 00:37:08,289 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-22 00:37:08,289 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-22 00:37:08,289 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-22 00:37:08,289 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-22 00:37:08,289 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-22 00:37:08,289 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-22 00:37:08,289 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-22 00:37:08,289 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-22 00:37:08,316 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-22 00:37:08,316 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-22 00:37:08,317 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\n. Find the sum of value in the csv file.\n\nContext:\nCSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):\nname,value\ntest,123\ntest1,456\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-22 00:37:09,916 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763743031-6IbBEHIzJL3qc52qCrOl', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763743031, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": 579\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 123, 'completion_tokens': 9, 'total_tokens': 132, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-22 00:37:09,916 - project2_logger - DEBUG - Extracted message content: {
+  "answer": 579
+}
+2025-11-22 00:37:09,916 - project2_logger - INFO - LLM output: {
+  "answer": 579
+}
+2025-11-22 00:37:09,916 - project2_logger - DEBUG - Final Answer: 579
+2025-11-22 00:39:06,230 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:39:06,230 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:39:31,687 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:39:31,687 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:39:46,102 - project2_logger - DEBUG - Navigating to URL: http://localhost:8001/sampletest.html
+2025-11-22 00:39:46,663 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-22 00:39:46,671 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>
+    Q234. Download 
+    <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">CSV</a>
+    . Find the sum of value in the csv file.
+  
+  <br>
+  <a href="http://example.com/submit">Submit Here</a>
+
+</body></html>]
+2025-11-22 00:39:46,672 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  Q234. Download
+  <a href="file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv">
+   CSV
+  </a>
+  . Find the sum of value in the csv file.
+  <br/>
+  <a href="http://example.com/submit">
+   Submit Here
+  </a>
+ </body>
+</html>
+]
+2025-11-22 00:39:46,672 - project2_logger - DEBUG - Found body text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here
+2025-11-22 00:39:46,672 - project2_logger - DEBUG - Found link [file:///Users/vijayang/Documents/IIT%20Data%20Science/project2/example.csv]
+2025-11-22 00:39:46,673 - project2_logger - DEBUG - Found file name: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-22 00:39:46,673 - project2_logger - DEBUG - Found link [http://example.com/submit]
+2025-11-22 00:39:46,673 - project2_logger - DEBUG - Found submit link [http://example.com/submit]
+2025-11-22 00:39:46,673 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit'}]
+2025-11-22 00:39:46,673 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': 'file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv', 'display_text': 'Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here', 'submit_link': 'http://example.com/submit', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'http://localhost:8001/sampletest.html'}]
+2025-11-22 00:39:46,673 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-22 00:39:46,673 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-22 00:39:46,673 - project2_logger - DEBUG - Input question text: Q234. Download|CSV|. Find the sum of value in the csv file.|Submit Here...
+2025-11-22 00:39:46,673 - project2_logger - DEBUG - Quiz question extracted: . Find the sum of value in the csv file....
+2025-11-22 00:39:46,673 - project2_logger - DEBUG - Found local file: file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv
+2025-11-22 00:39:46,696 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-22 00:39:46,697 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+. Find the sum of value in the csv file.
+
+Context:
+CSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):
+name,value
+test,123
+test1,456
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-22 00:39:46,697 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\n. Find the sum of value in the csv file.\n\nContext:\nCSV FILE (file:///Users/vijayang/Documents/IIT Data Science/project2/example.csv):\nname,value\ntest,123\ntest1,456\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-22 00:39:48,192 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763743189-fBUb7GmvnHsDyzrJtJcy', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763743189, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": 579\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 123, 'completion_tokens': 9, 'total_tokens': 132, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-22 00:39:48,192 - project2_logger - DEBUG - Extracted message content: {
+  "answer": 579
+}
+2025-11-22 00:39:48,192 - project2_logger - INFO - LLM output: {
+  "answer": 579
+}
+2025-11-22 00:39:48,192 - project2_logger - DEBUG - Final Answer: 579
+2025-11-22 00:39:48,192 - project2_logger - DEBUG - Submitting answer to http://example.com/submit with email your-email@example.com and answer 579 for quiz URL http://localhost:8001/sampletest.html
+2025-11-22 00:40:50,877 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:40:50,877 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:46:50,091 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:46:50,091 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:46:51,383 - project2_logger - DEBUG - Navigating to URL: https://tds-llm-analysis.s-anand.net/demo
+2025-11-22 00:46:52,240 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-22 00:46:52,249 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>POST this JSON to <span class="origin">https://tds-llm-analysis.s-anand.net</span>/submit
+
+<pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+
+<script type="module">
+for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+</script>
+</body></html>]
+2025-11-22 00:46:52,250 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  POST this JSON to
+  <span class="origin">
+   https://tds-llm-analysis.s-anand.net
+  </span>
+  /submit
+  <pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+  <script type="module">
+   for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+  </script>
+ </body>
+</html>
+]
+2025-11-22 00:46:52,250 - project2_logger - DEBUG - Found body text: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}
+2025-11-22 00:46:52,250 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': '', 'display_text': 'POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}', 'submit_link': ''}]
+2025-11-22 00:46:52,250 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': '', 'display_text': 'POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}', 'submit_link': '', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'https://tds-llm-analysis.s-anand.net/demo'}]
+2025-11-22 00:46:52,250 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-22 00:46:52,250 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-22 00:46:52,250 - project2_logger - DEBUG - Input question text: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}...
+2025-11-22 00:46:52,250 - project2_logger - DEBUG - Quiz question extracted: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you w...
+2025-11-22 00:46:52,251 - project2_logger - DEBUG - Found local file: 
+2025-11-22 00:46:52,251 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-22 00:46:52,251 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}
+
+Context:
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-22 00:46:52,251 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\nPOST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}\n\nContext:\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-22 00:46:53,772 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763743615-CzmMhBzs1EdlCk3csW2I', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763743615, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": "anything you want"\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 149, 'completion_tokens': 11, 'total_tokens': 160, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-22 00:46:53,772 - project2_logger - DEBUG - Extracted message content: {
+  "answer": "anything you want"
+}
+2025-11-22 00:46:53,772 - project2_logger - INFO - LLM output: {
+  "answer": "anything you want"
+}
+2025-11-22 00:46:53,772 - project2_logger - DEBUG - Final Answer: anything you want
+2025-11-22 00:46:53,772 - project2_logger - DEBUG - Submitting answer to  with email your-email@example.com and answer anything you want for quiz URL https://tds-llm-analysis.s-anand.net/demo
+2025-11-22 00:46:55,073 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:46:55,074 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:47:57,045 - project2_logger - DEBUG - Navigating to URL: https://tds-llm-analysis.s-anand.net/demo
+2025-11-22 00:47:57,853 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-22 00:47:57,859 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>POST this JSON to <span class="origin">https://tds-llm-analysis.s-anand.net</span>/submit
+
+<pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+
+<script type="module">
+for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+</script>
+</body></html>]
+2025-11-22 00:47:57,860 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  POST this JSON to
+  <span class="origin">
+   https://tds-llm-analysis.s-anand.net
+  </span>
+  /submit
+  <pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+  <script type="module">
+   for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+  </script>
+ </body>
+</html>
+]
+2025-11-22 00:47:57,861 - project2_logger - DEBUG - Found body text: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}
+2025-11-22 00:47:57,861 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': '', 'display_text': 'POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}', 'submit_link': ''}]
+2025-11-22 00:47:57,861 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': '', 'display_text': 'POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}', 'submit_link': '', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'https://tds-llm-analysis.s-anand.net/demo'}]
+2025-11-22 00:47:57,861 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-22 00:47:57,861 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-22 00:47:57,861 - project2_logger - DEBUG - Input question text: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}...
+2025-11-22 00:47:57,861 - project2_logger - DEBUG - Quiz question extracted: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you w...
+2025-11-22 00:47:57,861 - project2_logger - DEBUG - Found local file: 
+2025-11-22 00:47:57,861 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-22 00:47:57,861 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}
+
+Context:
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-22 00:47:57,861 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\nPOST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}\n\nContext:\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-22 00:47:59,284 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763743680-K1nXhoVqSdxpp5dMG7fM', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763743680, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": "anything you want"\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 149, 'completion_tokens': 11, 'total_tokens': 160, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-22 00:47:59,284 - project2_logger - DEBUG - Extracted message content: {
+  "answer": "anything you want"
+}
+2025-11-22 00:47:59,284 - project2_logger - INFO - LLM output: {
+  "answer": "anything you want"
+}
+2025-11-22 00:47:59,284 - project2_logger - DEBUG - Final Answer: anything you want
+2025-11-22 00:47:59,284 - project2_logger - DEBUG - Submitting answer to  with email your-email@example.com and answer anything you want for quiz URL https://tds-llm-analysis.s-anand.net/demo
+2025-11-22 00:58:32,439 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 00:58:32,439 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 00:58:40,115 - project2_logger - DEBUG - Navigating to URL: https://tds-llm-analysis.s-anand.net/demo
+2025-11-22 00:58:40,993 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-22 00:58:41,001 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>POST this JSON to <span class="origin">https://tds-llm-analysis.s-anand.net</span>/submit
+
+<pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+
+<script type="module">
+for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+</script>
+</body></html>]
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  POST this JSON to
+  <span class="origin">
+   https://tds-llm-analysis.s-anand.net
+  </span>
+  /submit
+  <pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+  <script type="module">
+   for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+  </script>
+ </body>
+</html>
+]
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - Found body text: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': '', 'display_text': 'POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}', 'submit_link': ''}]
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': '', 'display_text': 'POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}', 'submit_link': '', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'https://tds-llm-analysis.s-anand.net/demo'}]
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-22 00:58:41,002 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - Input question text: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}...
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - Quiz question extracted: POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you w...
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - Found local file: 
+2025-11-22 00:58:41,002 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+POST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "|https://tds-llm-analysis.s-anand.net|/demo",
+  "answer": "anything you want"
+}
+
+Context:
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-22 00:58:41,002 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\nPOST this JSON to|https://tds-llm-analysis.s-anand.net|/submit|{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "|https://tds-llm-analysis.s-anand.net|/demo",\n  "answer": "anything you want"\n}\n\nContext:\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-22 00:58:42,732 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763744323-x5pYCK3RgRt8KRzkMpq0', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763744323, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": "anything you want"\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 149, 'completion_tokens': 11, 'total_tokens': 160, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-22 00:58:42,732 - project2_logger - DEBUG - Extracted message content: {
+  "answer": "anything you want"
+}
+2025-11-22 00:58:42,732 - project2_logger - INFO - LLM output: {
+  "answer": "anything you want"
+}
+2025-11-22 00:58:42,732 - project2_logger - DEBUG - Final Answer: anything you want
+2025-11-22 00:58:42,732 - project2_logger - DEBUG - Submitting answer to  with email your-email@example.com and answer anything you want for quiz URL https://tds-llm-analysis.s-anand.net/demo
+2025-11-22 01:26:25,611 - project2_logger - INFO - This will be written to project2.log
+2025-11-22 01:26:25,611 - project2_logger - ERROR - Errors also go to the log file
+2025-11-22 01:26:56,657 - project2_logger - DEBUG - Navigating to URL: https://tds-llm-analysis.s-anand.net/demo
+2025-11-22 01:26:57,935 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-22 01:26:57,942 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>POST this JSON to <span class="origin">https://tds-llm-analysis.s-anand.net</span>/submit
+
+<pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+
+<script type="module">
+for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+</script>
+</body></html>]
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  POST this JSON to
+  <span class="origin">
+   https://tds-llm-analysis.s-anand.net
+  </span>
+  /submit
+  <pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+  <script type="module">
+   for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+  </script>
+ </body>
+</html>
+]
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - Found body text: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': '', 'display_text': 'POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}', 'submit_link': ''}]
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': '', 'display_text': 'POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}', 'submit_link': '', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'https://tds-llm-analysis.s-anand.net/demo'}]
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-22 01:26:57,944 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - Input question text: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}...
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - Quiz question extracted: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+...
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - Found local file: 
+2025-11-22 01:26:57,944 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}
+
+Context:
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-22 01:26:57,944 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\nPOST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}\n\nContext:\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-22 01:27:00,381 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1763746021-aWMdLj3sRbbrSCt2QcB2', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1763746021, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": "anything you want"\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_560af6e559', 'usage': {'prompt_tokens': 145, 'completion_tokens': 11, 'total_tokens': 156, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-22 01:27:00,381 - project2_logger - DEBUG - Extracted message content: {
+  "answer": "anything you want"
+}
+2025-11-22 01:27:00,381 - project2_logger - INFO - LLM output: {
+  "answer": "anything you want"
+}
+2025-11-22 01:27:00,381 - project2_logger - DEBUG - Final Answer: anything you want
+2025-11-22 01:27:00,381 - project2_logger - DEBUG - Submitting answer to  with email your-email@example.com and answer anything you want for quiz URL https://tds-llm-analysis.s-anand.net/demo
+2025-11-29 15:09:38,579 - project2_logger - INFO - This will be written to project2.log
+2025-11-29 15:09:38,579 - project2_logger - ERROR - Errors also go to the log file
+2025-11-29 15:10:34,888 - project2_logger - DEBUG - Navigating to URL: https://tds-llm-analysis.s-anand.net/demo
+2025-11-29 15:10:39,008 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-29 15:10:39,016 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>POST this JSON to <span class="origin">https://tds-llm-analysis.s-anand.net</span>/submit
+
+<pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+
+<script type="module">
+for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+</script>
+</body></html>]
+2025-11-29 15:10:39,017 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  POST this JSON to
+  <span class="origin">
+   https://tds-llm-analysis.s-anand.net
+  </span>
+  /submit
+  <pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+  <script type="module">
+   for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+  </script>
+ </body>
+</html>
+]
+2025-11-29 15:10:39,017 - project2_logger - DEBUG - Found body text: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}
+2025-11-29 15:10:39,017 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': '', 'display_text': 'POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}', 'submit_link': ''}]
+2025-11-29 15:10:39,017 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': '', 'display_text': 'POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}', 'submit_link': '', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'https://tds-llm-analysis.s-anand.net/demo'}]
+2025-11-29 15:10:39,017 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-29 15:10:39,017 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-29 15:10:39,017 - project2_logger - DEBUG - Input question text: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}...
+2025-11-29 15:10:39,017 - project2_logger - DEBUG - Quiz question extracted: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+...
+2025-11-29 15:10:39,017 - project2_logger - DEBUG - Found local file: 
+2025-11-29 15:10:39,017 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-29 15:10:39,018 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}
+
+Context:
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-29 15:10:39,018 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\nPOST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}\n\nContext:\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-29 15:10:41,394 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1764400273-K8kxGv6jsdwJEIwf9mBX', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1764400273, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": "anything you want"\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_67cf3fed12', 'usage': {'prompt_tokens': 145, 'completion_tokens': 11, 'total_tokens': 156, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-29 15:10:41,394 - project2_logger - DEBUG - Extracted message content: {
+  "answer": "anything you want"
+}
+2025-11-29 15:10:41,394 - project2_logger - INFO - LLM output: {
+  "answer": "anything you want"
+}
+2025-11-29 15:10:41,394 - project2_logger - DEBUG - Final Answer: anything you want
+2025-11-29 15:10:41,394 - project2_logger - DEBUG - Submitting answer to  with email your-email@example.com and answer anything you want for quiz URL https://tds-llm-analysis.s-anand.net/demo
+2025-11-29 15:11:11,291 - project2_logger - DEBUG - Navigating to URL: https://tds-llm-analysis.s-anand.net/demo
+2025-11-29 15:11:12,151 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-29 15:11:12,157 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>POST this JSON to <span class="origin">https://tds-llm-analysis.s-anand.net</span>/submit
+
+<pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+
+<script type="module">
+for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+</script>
+</body></html>]
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  POST this JSON to
+  <span class="origin">
+   https://tds-llm-analysis.s-anand.net
+  </span>
+  /submit
+  <pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+  <script type="module">
+   for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+  </script>
+ </body>
+</html>
+]
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - Found body text: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': '', 'display_text': 'POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}', 'submit_link': ''}]
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': '', 'display_text': 'POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}', 'submit_link': '', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'https://tds-llm-analysis.s-anand.net/demo'}]
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-29 15:11:12,158 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - Input question text: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}...
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - Quiz question extracted: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+...
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - Found local file: 
+2025-11-29 15:11:12,158 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}
+
+Context:
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-29 15:11:12,158 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\nPOST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}\n\nContext:\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-29 15:11:13,956 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1764400306-yd9uAH4Uk7jNhP35VjpF', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1764400306, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": "anything you want"\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_67cf3fed12', 'usage': {'prompt_tokens': 145, 'completion_tokens': 11, 'total_tokens': 156, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-29 15:11:13,956 - project2_logger - DEBUG - Extracted message content: {
+  "answer": "anything you want"
+}
+2025-11-29 15:11:13,956 - project2_logger - INFO - LLM output: {
+  "answer": "anything you want"
+}
+2025-11-29 15:11:13,956 - project2_logger - DEBUG - Final Answer: anything you want
+2025-11-29 15:11:13,956 - project2_logger - DEBUG - Submitting answer to  with email your-email@example.com and answer anything you want for quiz URL https://tds-llm-analysis.s-anand.net/demo
+2025-11-29 15:16:04,287 - project2_logger - DEBUG - Navigating to URL: https://tds-llm-analysis.s-anand.net/demo
+2025-11-29 15:16:05,130 - project2_logger - DEBUG - Fetched rendered DOM successfully
+2025-11-29 15:16:05,136 - project2_logger - DEBUG - Rendered HTML [<html><head></head><body>POST this JSON to <span class="origin">https://tds-llm-analysis.s-anand.net</span>/submit
+
+<pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+
+<script type="module">
+for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+</script>
+</body></html>]
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - HTML Parsed in Soup [<html>
+ <head>
+ </head>
+ <body>
+  POST this JSON to
+  <span class="origin">
+   https://tds-llm-analysis.s-anand.net
+  </span>
+  /submit
+  <pre>{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "<span class="origin">https://tds-llm-analysis.s-anand.net</span>/demo",
+  "answer": "anything you want"
+}
+</pre>
+  <script type="module">
+   for (const el of document.querySelectorAll(".origin")) {
+  el.innerHTML = window.location.origin;
+}
+  </script>
+ </body>
+</html>
+]
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - Found body text: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - Parsed Dictionary 
+ [{'file_name': '', 'display_text': 'POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}', 'submit_link': ''}]
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - Scrapped Data 
+ [{'file_name': '', 'display_text': 'POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}', 'submit_link': '', 'email': 'your-email@example.com', 'secret': 'Vg@iit_2025', 'url': 'https://tds-llm-analysis.s-anand.net/demo'}]
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - Before calling create_prompt_and_call_llm
+2025-11-29 15:16:05,137 - project2_logger - INFO - Creating prompt for LLM...
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - Input question text: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}...
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - Quiz question extracted: POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+...
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - Found local file: 
+2025-11-29 15:16:05,137 - project2_logger - INFO - Calling LLM via CLI...
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - LLM Prompt:
+
+You are solving an automated quiz. Read the question and give ONLY the answer.
+
+Question:
+POST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{
+  "email": "your email",
+  "secret": "your secret",
+  "url": "https://tds-llm-analysis.s-anand.net/demo",
+  "answer": "anything you want"
+}
+
+Context:
+
+
+Your answer MUST be a pure JSON:
+{
+  "answer": <value>
+}
+Do NOT add extra text.
+
+2025-11-29 15:16:05,137 - project2_logger - DEBUG - Sending request to OpenAI API at https://aipipe.org/openrouter/v1/chat/completions with payload: {'model': 'gpt-4o-mini', 'messages': [{'role': 'system', 'content': 'You are a smart quiz contestant. Only return the answer to the question and nothing else. Use given input data to answer the question'}, {'role': 'user', 'content': '\nYou are solving an automated quiz. Read the question and give ONLY the answer.\n\nQuestion:\nPOST this JSON tohttps://tds-llm-analysis.s-anand.net/submit{\n  "email": "your email",\n  "secret": "your secret",\n  "url": "https://tds-llm-analysis.s-anand.net/demo",\n  "answer": "anything you want"\n}\n\nContext:\n\n\nYour answer MUST be a pure JSON:\n{\n  "answer": <value>\n}\nDo NOT add extra text.\n'}], 'response_format': {'type': 'json_object'}}
+2025-11-29 15:16:06,593 - project2_logger - DEBUG - Received response from OpenAI API: {'id': 'gen-1764400599-dgW0bAsA8LtAfqWVr5xS', 'provider': 'OpenAI', 'model': 'openai/gpt-4o-mini', 'object': 'chat.completion', 'created': 1764400599, 'choices': [{'logprobs': None, 'finish_reason': 'stop', 'native_finish_reason': 'stop', 'index': 0, 'message': {'role': 'assistant', 'content': '{\n  "answer": "anything you want"\n}', 'refusal': None, 'reasoning': None}}], 'system_fingerprint': 'fp_50906f2aac', 'usage': {'prompt_tokens': 145, 'completion_tokens': 11, 'total_tokens': 156, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}}}
+2025-11-29 15:16:06,593 - project2_logger - DEBUG - Extracted message content: {
+  "answer": "anything you want"
+}
+2025-11-29 15:16:06,593 - project2_logger - INFO - LLM output: {
+  "answer": "anything you want"
+}
+2025-11-29 15:16:06,593 - project2_logger - DEBUG - Final Answer: anything you want
+2025-11-29 15:16:06,593 - project2_logger - DEBUG - Submitting answer to  with email your-email@example.com and answer anything you want for quiz URL https://tds-llm-analysis.s-anand.net/demo
